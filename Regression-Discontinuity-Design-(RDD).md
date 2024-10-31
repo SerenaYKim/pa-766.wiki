@@ -55,6 +55,7 @@ ggplot(carpenter_dobkin_2009, aes(x = agecell)) +
   theme_minimal() +
   theme(legend.position = "top")
 ```
+![0eafea69-f213-4aaa-a2b5-4438c8efa6ca](https://github.com/user-attachments/assets/2bdd2d77-124f-4ddb-a616-94c4f7966fc1)
 
 
 ### Estimation 
